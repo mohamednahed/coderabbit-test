@@ -8,3 +8,4 @@ function calculateTotal(price, discount) {
 }
 
 console.log(calculateTotal(100, 20));
+calculator.js
